@@ -1,0 +1,20 @@
+# Gradle
+.gradle
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Kotlin 2.0 (carpeta de sesión del compilador)
+.kotlin/
+
+# Config local de la máquina — NO debe ir al repo
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+/.idea/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
